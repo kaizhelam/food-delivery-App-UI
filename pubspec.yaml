@@ -1,0 +1,26 @@
+name: mini_app
+description: "NEXUS CyberLock 2077 — a futuristic cyberpunk lock screen with neon glow, Face ID & fingerprint unlocks, glassmorphism, and TikTok-viral motion."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  provider: ^6.1.5+1
+  flutter_svg: ^2.0.10
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
